@@ -1,0 +1,19 @@
+# Secret files — NEVER commit these!
+.env
+*.session
+*.session-journal
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Bot user folders
+users/
+
+# Installed flag
+_tz_installed
+
+# Logs
+*.log
